@@ -1,0 +1,24 @@
+You can configure a handful of options in `config.yml`. Here is a detailed explanation of all the options.
+
+## Model Engine
+Options under this category handle the functions in-game.
+
+### Marker-Tick
+Setting this value to a positive integer will specify how many ticks the plugin will wait before setting the armor stand back to marker, after exiting a block.
+If you see any weird behaviors, such as model forever darkened, or there are errors in the console. Set the value to -1 and disable this function.
+Known plugins that clash with this option: Denizen
+
+### Animation
+Tell Model Engine the default animation for the 4 listed states: `idle`, `walk`, `fall`, and `land`. Default values are the same as the states.
+
+### Animation-Mode
+The animation mode used when rotating models. Stable is more precise but also more choppy. Smooth is smoother but inconsistent.
+
+## Model Generator
+This category handles the functions for the generator
+
+### Generate On Start
+Enabling this option will have the generator generates a new set of configs every time it starts. If disabled, use `/me reload models` to regenerate the model files.
+
+### Namespace
+The namespace used to generate the folder of all model files. Usually, it will be your server name.
