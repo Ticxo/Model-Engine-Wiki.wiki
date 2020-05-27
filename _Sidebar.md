@@ -1,18 +1,18 @@
 * Before You Start
-  * Limitations
-  * Known Bugs
+  * [Limitations](https://github.com/Ticxo/Model-Engine/wiki/Limitations)
+  * [Known Bugs](https://github.com/Ticxo/Model-Engine/wiki/Known-Bugs)
 
 * Model Engine
-  * Configuration
-  * Commands and Permission
+  * [Configuration](https://github.com/Ticxo/Model-Engine/wiki/Configuration)
+  * [Commands and Permission](https://github.com/Ticxo/Model-Engine/wiki/Commands-and-Permission)
 
 * Modeling
-  * Recommended tool
+  * [Recommended tool](https://github.com/Ticxo/Model-Engine/wiki/Recommended-Tool)
   * Making your first model
 
 * Animation
   * Everything about animating
 
 * Mythic Mobs Integration
-  * Mechanics
-  * Targeter
+  * [Mechanics](https://github.com/Ticxo/Model-Engine/wiki/Mechanics)
+  * [Targeter](https://github.com/Ticxo/Model-Engine/wiki/Targeter)
