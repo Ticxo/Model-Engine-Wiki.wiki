@@ -1,0 +1,1 @@
+To start creating custom models, you can use any tools that support bedrock entity modeling and animation. We particularly recommend using [BlockBench](https://blockbench.net/). It is a free tool that we use to create all sorts of models, and the tool we use to demonstrate how to create models and animate them.
