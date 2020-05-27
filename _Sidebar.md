@@ -4,7 +4,7 @@
 
 * Model Engine
   * Configuration
-  * Commands
+  * Commands and Permission
 
 * Modeling
   * Recommended tool
