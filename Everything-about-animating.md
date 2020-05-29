@@ -46,13 +46,15 @@ Let's add some animations to the model we made before.
 These are 3 very basic animations done simply by moving and rotating a few parts. However, more complicated animations are also done by such methods, only using more frames to create more fluid movements. Since this model is a robot, robotic movements are fine.
 
 ## Importing Animations
-We can apply these animations by exporting the animation JSON file, and putting it under `resource pack/assets/<namespace>/animations` in your plugins folder.  
+We can apply these animations by exporting the animation JSON file, and putting it under `resource pack/assets/<namespace>/animations` in your plugins folder. Make sure that the exported file is named under the format `modelid.animations.json`:  
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/export_animation.png)
 
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/exported_location.png)
 
 ## Results
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/kindletronjr_in_game.gif)
+
+> Note: the animations shown here is controlled through MythicMobs.
 
 With enough patience, you too can achieve something like this:
 
