@@ -46,7 +46,7 @@ Let's add some animations to the model we made before.
 These are 3 very basic animations done simply by moving and rotating a few parts. However, more complicated animations are also done by such methods, only using more frames to create more fluid movements. Since this model is a robot, robotic movements are fine.
 
 ## Importing Animations
-We can apply these animations my exporting the animation JSON file, and putting it under `resource pack/assets/<namespace>/animations` in your plugins folder.  
+We can apply these animations by exporting the animation JSON file, and putting it under `resource pack/assets/<namespace>/animations` in your plugins folder.  
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/export_animation.png)
 
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/exported_location.png)
