@@ -11,7 +11,7 @@
   * Making your first model
 
 * Animation
-  * Everything about animating
+  * [Everything about animating](https://github.com/Ticxo/Model-Engine/wiki/Everything-about-animating)
 
 * Mythic Mobs Integration
   * [Mechanics](https://github.com/Ticxo/Model-Engine/wiki/Mechanics)
