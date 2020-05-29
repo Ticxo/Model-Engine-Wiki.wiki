@@ -52,4 +52,8 @@ We can apply these animations my exporting the animation JSON file, and putting 
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/exported_location.png)
 
 ## Results
-![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/kindletronjr_in_game.gif)
+> ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/animation/kindletronjr_in_game.gif)
+
+With enough patience, you too can achieve something like this:
+
+[Video Demo](https://youtu.be/q_PGwPKPn-U)
