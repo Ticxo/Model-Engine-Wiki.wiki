@@ -81,3 +81,4 @@ You can then reload the plugin by doing `/me reload models`, and either host or 
 
 ## Result
 ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/modeling/kindletronjr_in_game.gif)
+> Note: The mob is spawned through MythicMobs.
