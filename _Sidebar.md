@@ -8,7 +8,7 @@
 
 * Modeling
   * [Recommended tool](https://github.com/Ticxo/Model-Engine/wiki/Recommended-Tool)
-  * Making your first model
+  * [Making your first model](https://github.com/Ticxo/Model-Engine/wiki/Making-your-first-model)
 
 * Animation
   * [Everything about animating](https://github.com/Ticxo/Model-Engine/wiki/Everything-about-animating)
