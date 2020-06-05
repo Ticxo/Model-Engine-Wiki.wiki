@@ -17,6 +17,8 @@ The `Model` mechanics is the most important mechanic in Model Engine. It applies
 `- model{mid=kindletronjr;n=false} @self ~onSpawn`  
 This will apply the model to the caster when it spawns, but there will be no nametag.
 
+***
+
 ## State
 If you want your model to play some custom animations, you must use this mechanic. It controls how the animation should be played, and help you remove one when you want it to stop.
 | Attribute  | Aliases       | Description                                                                                              | Default |
