@@ -10,6 +10,6 @@ With limitations comes with bugs. Some are on the to-do list and some are unfixa
   * Marker armor stands are darkened when inside ground just a little bit. This is Minecraft applying lighting according to hitbox instead of the entity model.
     * Apply night vision effect to all players (doesn't work with shaders)
     * Set armor stand on fire forever (entities glow in the dark, and with shaders, it may glow orange)
-    * Always have pivot points of bones be 0.8 blocks above ground (limits you from creating small models)
+    * Always have pivot points of bones be 0.8 blocks (12.8 pixels high in BlockBench) above ground (limits you from creating small models)
 
 Keep expanding this list by joining our [Discord](https://discord.gg/kngdsQT) and report any bugs you find!
