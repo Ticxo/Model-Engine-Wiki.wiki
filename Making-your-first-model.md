@@ -32,7 +32,8 @@ In Blockbench, you can create a `Bone` by adding a folder/group to the outliner.
 
 Let's make a simple humanoid model. Meet Kindletron JR.  
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/modeling/ME-Model-1.png)
-> Note: Conveniently, the grid in BlockBench is exactly the ground level of Minecraft. If you want the model to be standing, make sure the feet are touching that grid!
+When modeling, make sure you look at the grid in Blockbench and see if your model is facing North. Model Engine uses North as the default forward direction.
+> Note: Conveniently, the grid is also exactly the ground level of Minecraft. If you want the model to be standing, make sure the feet are touching that grid!
 
 ## Parenting
 No, this has nothing to do with teaching children.  
