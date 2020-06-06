@@ -73,8 +73,10 @@ Due to Minecraft's limitation, the width and depth of the hitbox must be the sam
 That's it! You have created your first model!
 
 ## Exporting and Importing
-All there is left to do is exporting the model, and loading it into Model Engine, which is pretty easy to do. Before exporting, make sure your model is NOT using Box UV. It will mess up the loading process.  
-You can uncheck this option by heading to `Files/Project` and uncheck `Box UV`.  
+All there is left to do is exporting the model, and loading it into Model Engine, which is pretty easy to do.  
+> **IMPORTANT**: Before exporting, make sure your model is NOT using Box UV. It will mess up the loading process.  
+You can uncheck this option by heading to `Files/Project` and uncheck `Box UV`.
+
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/modeling/deselect_box_uv.png)
 
 Afterward, you can export the model as Bedrock Geometry by clicking `Files/Export/Export Bedrock Geometry`, and export the JSON file with the file name formatted as `<model id>.json`. If you have drawn the texture for the model, save the image as well with the file name formatted as `<model id>.png`.  
