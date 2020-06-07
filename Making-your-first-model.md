@@ -17,6 +17,7 @@ A model is assembled through multiple armor stands, and each armor stand represe
 
 Hence, `Cube` obeys the laws and restrictions of Minecraft Item Modeling:
 * Could only rotate in 22.5 degrees increment
+* Angles could only be within 45 to -45
 * Could only rotate in one axis
 * Could not be larger than 48x48x48
 
