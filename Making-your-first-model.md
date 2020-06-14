@@ -19,12 +19,12 @@ Hence, `Cube` obeys the laws and restrictions of Minecraft Item Modeling:
 * Could only rotate in 22.5 degrees increment
 * Angles could only be within 45 to -45
 * Could only rotate in one axis
-* Could not be larger than 48x48x48 (Referring to the combined cubes, NOT individual cube)
+* Could not be larger than 48x48x48
 
-However, `Bone` has no such restriction:
+However, `Bone` has less restriction:
 * Could rotate freely
 * Could rotate in more than one axis
-* Could be larger than 48x48x48 (Referring to the combined bones, NOT the cubes within the bone)
+* **Could not be larger than 48x48x48 (To make a model larger than this, combine bones together using parenting.)**
 
 You can build the entire model with only bones, but since each bone represents an armor stand, it is wise to keep a balance between `Bone` and `Cube`.
 
