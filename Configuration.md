@@ -6,7 +6,10 @@ Options under this category handle the functions in-game.
 ### Marker-Tick
 Setting this value to a positive integer will specify how many ticks the plugin will wait before setting the armor stand back to marker, after exiting a block.
 If you see any weird behaviors, such as model forever darkened, or there are errors in the console. Set the value to -1 and disable this function.
-Known plugins that clash with this option: Denizen
+
+### Force-Update-Tick
+Setting this value to a positive integer will activate this function, which sends a force update packet every said tick. The lower the value, the more update packets it will send, which causes models to be laggier/choppy, but fixes any rotational error as soon as possible.  
+Note that this option **DOES NOT** fix the client-side desync. It will only alleviate the desync.
 
 ### Animation
 Tell Model Engine the default animation for the 4 listed states: `idle`, `walk`, `fall`, and `land`. Default values are the same as the states.
