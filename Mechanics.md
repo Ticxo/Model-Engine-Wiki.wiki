@@ -33,3 +33,33 @@ If you want your model to play some custom animations, you must use this mechani
 ### Example
 `- state{mid=kindletronjr;s=attack;li=3;lo=3} @self ~onAttack`  
 This will add an `attack` state to the specified model, and gives it 3 ticks to transition in and out of the animation.
+
+***
+
+## ChangePart
+Change the target’s head slot to the custom model id of the part of the model. This mechanic is not restricted to model parts, so when trying to use on parts, use this mechanic together with `ModelPart` targeter.
+
+***
+
+## SubModel
+Add a part to the targeted part's child list. It can be any parts from any models, and if the appended part contains children, they will be added as well.
+
+***
+
+## Petrify
+Kill the targeted entity but leave the model behind. Can specify which model to be left.
+
+***
+
+## Tint
+Tint the whole model or part of the model to the desired color. Note that this can tint the original texture, meaning when the color is white (FFFFFF), it will display the original texture.
+
+***
+
+## Enchant
+Enchant the whole model or part of the model.
+
+***
+
+## DefaultState
+Overwrite the default state the model is currently using. In other words, this can change `idle`, `walk`, `fall`, and `land` animation on the fly, which does not need reload, will not overwrite default state inside the config, and is specific to the targeted model only.
