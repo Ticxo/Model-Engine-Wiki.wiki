@@ -84,7 +84,7 @@ Afterward, you can export the model as Bedrock Geometry by clicking `Files/Expor
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/modeling/exporting.png)
 
 You can finally view the model in-game! Simply drag the json file into `resource pack/assets/<namespace>/entities` and the texture file into `resource pack/assets/<namespace>/textures/entity`.  
-You can then reload the plugin by doing `/me reload models`, and either host or copy the `resource pack` folder into Minecraft's resource pack folder. Remember, if you want to directly use the `resource pack` folder as the resource pack, be sure to add `pack.png` and `pack.mcmeta`.
+You can then reload the plugin by doing `/meg reload models`, and either host or copy the `resource pack` folder into Minecraft's resource pack folder. Remember, if you want to directly use the `resource pack` folder as the resource pack, be sure to add `pack.png` and `pack.mcmeta`.
 
 ## Result
 > ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/modeling/kindletronjr_in_game.gif)
