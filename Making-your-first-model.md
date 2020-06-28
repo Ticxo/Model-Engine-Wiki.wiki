@@ -87,5 +87,5 @@ You can finally view the model in-game! Simply drag the json file into `entities
 You can then reload the plugin by doing `/meg reload models`, and either host or copy the `resource pack` folder into Minecraft's resource pack folder. Remember, if you want to directly use the `resource pack` folder as the resource pack, be sure to add `pack.png` and `pack.mcmeta`.
 
 ## Result
-> ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/modeling/kindletronjr_in_game.gif)
+> ![](https://github.com/Ticxo/Model-Engine/blob/master/wiki/modeling/kindletronjr_in_game.gif)  
 > Note: The mob is spawned through MythicMobs.
