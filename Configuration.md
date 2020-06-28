@@ -25,3 +25,16 @@ Enabling this option will have the generator generates a new set of configs ever
 
 ### Namespace
 The namespace used to generate the folder of all model files. Usually, it will be your server name.
+
+### Enable Error
+If enabled, provides useful logs on why your model is not working properly.
+
+## Experimental Options
+Contains togglable features that are generally considered to be unsafe. Use them at your own risk.
+
+### Use ProtocolLib
+If ProtocolLib is present and this option is enabled, Model Engine would use ProtocolLib's packet handler instead. Enable this option when Model Engine is crashing with other plugins, it **might** fix them.
+
+### Hyper Accurate Model
+**This function is super dangerous**  
+When enabled, Model Engine will remove all client-side position and rotation lags. **However, this would also create massive glitching on models.**
