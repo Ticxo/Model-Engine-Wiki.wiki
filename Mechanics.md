@@ -1,6 +1,6 @@
 # Mechanics
 Currently, you can only view models through Mythic Mobs, a plugin that edits mob behavior.  
-Click [here](https://github.com/Ticxo/Model-Engine/blob/master/wiki/MythicMobs/MM_Mechanics.png) to see the full list of mechanics.
+Click [here](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/MythicMobs/MM_Mechanics.png) to see the full list of mechanics.
 
 ## Model
 The `Model` mechanics is the most important mechanic in Model Engine. It applies a model to the mob casting the skill.
