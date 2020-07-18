@@ -14,5 +14,5 @@
   * [Everything about animating](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Everything-about-animating)
 
 * Mythic Mobs Integration
-  * [Mechanics](https://github.com/Ticxo/Model-Engine/wiki/Mechanics)
-  * [Targeter](https://github.com/Ticxo/Model-Engine/wiki/Targeter)
+  * [Mechanics](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics)
+  * [Targeter](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Targeter)
