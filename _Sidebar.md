@@ -1,17 +1,17 @@
 * Before You Start
-  * [Limitations](https://github.com/Ticxo/Model-Engine/wiki/Limitations)
-  * [Known Bugs](https://github.com/Ticxo/Model-Engine/wiki/Known-Bugs)
+  * [Limitations](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Limitations)
+  * [Known Bugs](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Known-Bugs)
 
 * Model Engine
-  * [Configuration](https://github.com/Ticxo/Model-Engine/wiki/Configuration)
-  * [Commands and Permission](https://github.com/Ticxo/Model-Engine/wiki/Commands-and-Permission)
+  * [Configuration](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Configuration)
+  * [Commands and Permission](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Commands-and-Permission)
 
 * Modeling
-  * [Recommended tool](https://github.com/Ticxo/Model-Engine/wiki/Recommended-Tool)
-  * [Making your first model](https://github.com/Ticxo/Model-Engine/wiki/Making-your-first-model)
+  * [Recommended tool](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Recommended-Tool)
+  * [Making your first model](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model)
 
 * Animation
-  * [Everything about animating](https://github.com/Ticxo/Model-Engine/wiki/Everything-about-animating)
+  * [Everything about animating](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Everything-about-animating)
 
 * Mythic Mobs Integration
   * [Mechanics](https://github.com/Ticxo/Model-Engine/wiki/Mechanics)
