@@ -12,7 +12,7 @@ Setting this value to a positive integer will activate this function, which send
 Note that this option **DOES NOT** fix the client-side desync. It will only alleviate the desync.
 
 ### Animation
-Tell Model Engine the default animation for the 4 listed states: `idle`, `walk`, `fall`, and `land`. Default values are the same as the states.
+Tell Model Engine the default animation for the 4 listed states: `idle`, `walk`, `fall`, `land` and `death`. Default values are the same as the states.
 
 ### Animation-Mode
 The animation mode used when rotating models. Stable is more precise but also more choppy. Smooth is smoother but inconsistent.
