@@ -9,3 +9,5 @@ There are only a few commands and one permission.
 `/meg reload config`: Only reload the config.
 
 `/meg reload models`: Regenerate the models.
+
+`/meg remove`: Remove all models that are bugged, i.e. models that did not despawn correctly after server restart.
