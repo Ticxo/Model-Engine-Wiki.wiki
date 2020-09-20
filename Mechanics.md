@@ -62,4 +62,4 @@ Enchant the whole model or part of the model.
 ***
 
 ## DefaultState
-Overwrite the default state the model is currently using. In other words, this can change `idle`, `walk`, `fall`, and `land` animation on the fly, which does not need reload, will not overwrite default state inside the config, and is specific to the targeted model only.
+Overwrite the default state the model is currently using. In other words, this can change `idle`, `walk`, `fall`, `land`, and `death` animation on the fly, which does not need reload, will not overwrite default state inside the config, and is specific to the targeted model only.
