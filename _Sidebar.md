@@ -9,6 +9,7 @@
 * Modeling
   * [Recommended tool](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Recommended-Tool)
   * [Making your first model](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model)
+  * [Exporting and Importing](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Exporting-and-Importing)
 
 * Animation
   * [Everything about animating](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Everything-about-animating)
