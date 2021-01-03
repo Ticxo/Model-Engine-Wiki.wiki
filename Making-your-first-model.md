@@ -19,7 +19,7 @@ Hence, `Cube` obeys the laws and restrictions of Minecraft Item Modeling:
 * Could only rotate in 22.5 degrees increment
 * Angles could only be within 45 to -45
 * Could only rotate in one axis
-* Could not be larger than 48x48x48
+* Could not be larger than 80x80x80
 
 However, `Bone` has less restriction:
 * Could rotate freely
