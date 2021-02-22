@@ -27,7 +27,3 @@ The namespace used to generate the folder of all model files. Usually, it will b
 
 ### Enable Error
 If enabled, provides useful logs on why your model is not working properly.
-
-### Hyper Accurate Model
-**This function is super dangerous**  
-When enabled, Model Engine will remove all client-side position and rotation lags. **However, this would also create massive glitching on models.**
