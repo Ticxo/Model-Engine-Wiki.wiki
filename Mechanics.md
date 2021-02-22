@@ -37,7 +37,7 @@ This will add an `attack` state to the specified model, and gives it 3 ticks to 
 ***
 
 ## ChangePart
-Change the target’s head slot to the custom model id of the part of the model. This mechanic is not restricted to model parts, so when trying to use on parts, use this mechanic together with `ModelPart` targeter.
+Change the target’s head slot to the custom model id of the part of the model.
 
 ***
 
