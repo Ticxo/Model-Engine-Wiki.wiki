@@ -2,8 +2,6 @@ With limitations comes with bugs. Some are on the to-do list and some are unfixa
 
 * Known Issues
   * Cannot draw bow when too close to custom modeled entities that do not use marker armor stand.
-  * Stable animation mode causes animations to look choppy when the entities are pushed around.
-  * Smooth animation mode causes delay to animation when entities rotate too fast.
 * Unfixable Bugs
   * Parts are not at exact locations. This is due to client-side smoothing on teleportations, which cause the model parts to move out of sync.
     * Avoid parenting to parts that move a lot, or increase the size of the parts so they look less obvious when out of sync
