@@ -5,10 +5,10 @@ You can uncheck this option by heading to `Files/Project` and uncheck `Box UV`.
 
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/deselect_box_uv.png)
 
-Afterward, you can export the model as Bedrock Geometry by clicking `Files/Export/Export Bedrock Geometry`, and export the JSON file with the file name formatted as `<model id>.json`. If you have drawn the texture for the model, save the image as well with the file name formatted as `<model id>.png`.  
+Afterward, you can save the model by clicking `Files/Save Project`. It should be saved under the `.bbmodel` format.  
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/exporting.png)
 
-You can finally view the model in-game! Simply drag the json file into `plugins/Model Engine/entities` folder and the texture file into `plugins/Model Engine/resource pack/assets/<namespace>/textures/entity`.  
+You can finally view the model in-game! Simply drag the bbmodel file into `plugins/Model Engine/blueprints` folder.  
 You can then reload the plugin by doing `/meg reload models`, and either host or copy the `resource pack` folder into Minecraft's resource pack folder. Remember, if you want to directly use the `resource pack` folder as the resource pack, be sure to add `pack.png` and `pack.mcmeta`.
 
 ## Result
