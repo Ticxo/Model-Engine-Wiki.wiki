@@ -16,4 +16,3 @@
 
 * Mythic Mobs Integration
   * [Mechanics](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics)
-  * [Targeter](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Targeter)
