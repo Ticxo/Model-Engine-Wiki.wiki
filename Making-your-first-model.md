@@ -55,7 +55,7 @@ You can set a bone's pivot in BlockBench selecting the pivot tool, select the bo
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/ME-Model-3.png)
 
 ## Head Rotation
-When a creature looks at you, the head turns toward you, but the body stays still and only catch up after a second. You can do this in Model Engine too!  
+When a creature looks at you, the head turns toward you, but the body stays still and only catches up after a second. You can do this in Model Engine too!  
 All bones rotate like a body by default. If you want a bone to rotate like a head, all you need to do is find the bone, and add `h_` in front. Model Engine will interpret this as a head bone, remove the `h_`, and move this part like a normal head.  
 A model can have multiple head bones, so you can create models with multiple heads. Head bone can also have child bones, but all child bones would also need the `h_` flag in front.
 
@@ -70,5 +70,14 @@ The `Hitbox` works exactly like how vanilla hitboxes do. You can hit it, shoot a
 You can set both options by creating a bone called `hitbox` with a cube inside. Set the hitbox by resizing the cube's width and height, and set the head height by moving the pivot point's Y value of the `hitbox` bone.  
 Due to Minecraft's limitation, the width and depth of the hitbox must be the same. Therefore, Model Engine would only read the X size of the cube, and ignore the Z size.  
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/ME-Model-5.png)
+
+## Mounting Point
+You can set a specific location for the passenger to mount on. If the passenger is a player, the player can control the model using WASD control.  
+Create an empty bone named `mount` and place it wherever you like. The mount point can be animated, and if it is parented to another bone, it would follow the parent bone. Otherwise, it will just follow the base mob.
+
+## Hand Item
+Sometimes you would like the items to be synced in your model.  
+You can do so by creating a bone and add either `ir_` or `il_` to the front, which represents the right item and the left item respectively.
+> Note: The displayed item **IS NOT** displayed using the right and left hand, but rather the head slot. It might sound counter-intuitive, but this preserves animation accuracy.
 
 That's it! You have created your first model!
