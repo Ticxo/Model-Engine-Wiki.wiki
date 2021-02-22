@@ -1,4 +1,4 @@
-There are only a few commands and one permission.
+There are only a few commands and two permissions.
 
 ## Permission
 `modelengine.command.reload`: Allow players to reload the config and models.
