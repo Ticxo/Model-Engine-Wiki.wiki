@@ -1,2 +1,0 @@
-![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/MythicMobs/MM_Targeter.png)
-Or click [here](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/MythicMobs/MM_Targeter.png) for a larger image
