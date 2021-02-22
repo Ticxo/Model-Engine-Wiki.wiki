@@ -16,3 +16,6 @@
 
 * Mythic Mobs Integration
   * [Mechanics](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics)
+
+* Citizens Integration
+  * [Modeled NPC](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Modeled-NPC)
