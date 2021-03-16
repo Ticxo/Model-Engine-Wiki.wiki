@@ -2,7 +2,7 @@
 Modeling plays a big role in Model Engine. Without models, you cannot use Model Engine. 
 
 ## Tools
-ModelEngine is designed to work seamlessly with [BlockBench](https://blockbench.net/). It is a free modeling tool that supports Bedrock Entity modeling and animating. We recommend starting a Bedrock Model project but in theory, any project that supports animations works.
+ModelEngine is designed to work seamlessly with [BlockBench](https://blockbench.net/). It is a free modeling tool that supports Bedrock Entity modeling and animating. We recommend starting a Generic Model project but in theory, but any project that supports animations works.
 
 To start modeling, simply create a new Bedrock Model project in the start page. And fill in `File Name`. `File Name` would be the ID of the model in Model Engine, so choose wisely.
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/create_project.png)
