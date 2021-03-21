@@ -27,3 +27,7 @@ The namespace used to generate the folder of all model files. Usually, it will b
 
 ### Enable Error
 If enabled, provides useful logs on why your model is not working properly.
+
+### Compartment Size
+This value sets how much Custom Model Data to offset when generating models from another folder.  
+For example, you have 3 models in `blueprints` and 4 models in `blueprints/animals`. Model Engine will generate the 3 models in `blueprints` first, then offset the Custom Model Data by this value, and finally generate the 4 models in `blueprints/animals`.  
