@@ -17,6 +17,6 @@ There are only a few commands and two permissions.
 
 `/meg trait`: Citizen integrations.
 
-`/meg disguise <model id>`: Disguise yourself as a model.
+`/meg disguise <model id> <view disguise>`: Disguise yourself as a model.
 
 `/meg undisguise`: Undisguise yourself.
