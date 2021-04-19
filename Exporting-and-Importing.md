@@ -1,7 +1,7 @@
 ## Exporting and Importing
 All there is left to do is exporting the model, and loading it into Model Engine, which is pretty easy to do.  
 > **IMPORTANT**: Before exporting, make sure your model is NOT using Box UV. It will mess up the loading process.  
-You can uncheck this option by heading to `Files/Project` and uncheck `Box UV`.
+You can uncheck this option by heading to `Files/Project` and select `Per-face UV`.
 
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/deselect_box_uv.png)
 
