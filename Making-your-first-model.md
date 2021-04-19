@@ -24,7 +24,7 @@ Hence, `Cube` obeys the laws and restrictions of Minecraft Item Modeling:
 However, `Bone` has less restriction:
 * Could rotate freely
 * Could rotate in more than one axis
-* **Could not be larger than 80x80x80 (To make a model larger than this, combine bones together using parenting.)**
+* **Could not be larger than 112x112x112 in total (To make a model larger than this, combine bones together using parenting.)**
 
 You can build the entire model with only bones, but since each bone represents an armor stand, it is wise to keep a balance between `Bone` and `Cube`.
 
@@ -62,13 +62,13 @@ A model can have multiple head bones, so you can create models with multiple hea
 We can do this to Kindletron JR. too. I will set `head` bone as the head.
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/ME-Model-4.png)
 
-## Hitbox and Head Height
-After creating the model, all there is left is assigning a hitbox and head height to the model.  
+## Hitbox and Eye Height
+After creating the model, all there is left is assigning a hitbox and eye height to the model.  
 The `Hitbox` works exactly like how vanilla hitboxes do. You can hit it, shoot arrows at it, and the model will get stuck if trying to pass through a gap too small for it.  
-`Head Height`, on the other hand, tells Model Engine how tall is the model. When a creature is short, it tends to look up at you. When it is tall, they look down on you. `Head Height` allows you to set the exact height of your model, so the model looks at you correctly.
+`Eye Height`, on the other hand, tells Model Engine how tall is the model. When a creature is short, it tends to look up at you. When it is tall, they look down on you. `Eye Height` allows you to set the exact height of your model, so the model looks at you correctly.
 
 You can set both options by creating a bone called `hitbox` with a cube inside. Set the hitbox by resizing the cube's width and height, and set the head height by moving the pivot point's Y value of the `hitbox` bone.  
-Due to Minecraft's limitation, the width and depth of the hitbox must be the same. Therefore, Model Engine would only read the X size of the cube, and ignore the Z size.  
+Due to Minecraft's limitation, the width and depth of the hitbox must be the same. Therefore, Model Engine would only read the X size of the cube, and ignore the Z size. However, the hitbox cube is not restricted by the [cube rules](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#bones-and-cubes), only by **Minecraft's hitbox limit (64x64x64 in blocks)**.  
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/ME-Model-5.png)
 
 ## Mounting Point
