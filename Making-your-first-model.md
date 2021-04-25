@@ -1,7 +1,8 @@
 # Model
 Model Engine needs model files to display them in game. It is designed to work seamlessly with [BlockBench](https://blockbench.net/), which is a free software that can be used for modeling, texturing, and animating. 
+> Note: This page does not focus on explaining how to use Blockbench or texturing. Please watch or read a tutorial online for that.
 
-To start modeling, simply create a new Generic Model project or Bedrock Model project (Generic is recommended) in the start page. And fill in `File Name`. `File Name` would be the ID of the model in Model Engine, so choose wisely.
+To start modeling, create a new Generic Model project or Bedrock Model project (Generic is recommended) in the start page. And fill in `File Name`. `File Name` would be the ID of the model in Model Engine, so choose wisely.
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/create_project.png)
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/create_project_2.png)
 
@@ -76,5 +77,12 @@ Create an empty bone named `mount` and place it wherever you like. The mount poi
 Sometimes you would like items to be synced in your model.  
 You can do so by creating a bone and add either `ir_` or `il_` to the front, which represents the right item and the left item respectively.
 > Note: The displayed item **IS NOT** displayed using the right and left hand, but rather the head slot. It might sound counter-intuitive, but this preserves animation accuracy.
+
+## Saving Generic Project (Recommended)
+After creating a model, you'll want to save it of course! Make sure you are using the correct format.
+Save the model, texture, and animations by clicking `Files/Save Project`. It should be saved under the `.bbmodel` format.
+> ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/exporting.png)
+## Saving Bedrock Project
+Save the model by clicking `Files/Save Model`. It should be saved under the `.json` format. It will want to have a .geo too, but it is unnecessary and should be removed. The texture can be saved by right clicking on it in the `TEXTURES` window and pressing `Save as`. The animations can be saved by going into the Animation tab and clicking `Animation/Save all Animations` You can also just press Ctrl+S to save all of these.
 
 That's it! You have created your first model!
