@@ -1,5 +1,4 @@
-### Due to how often people have the listed issues, this page has been created. Give it a look, maybe it'll solve your issues.
-
+### Due to how often people have the listed issues in game, this page has been created. Give it a look, maybe it'll solve your issues.
 
 #### Mob falling out of the world 
 1.  There is no hitbox.
