@@ -17,6 +17,7 @@ Because the new models are put into a resource pack, `Cubes` must obey the laws 
 * Rotations can only be 0, 22.5, -22.5, 45, and -45. Rotations like 90 and 67.5 do not count.
 * Only one axis can have a rotation
 * Cannot be larger than 112x112x112 pixels, or 7x7x7 blocks (technically 3x3x3 blocks, but Model Engine uses display sizes to work around it)
+> Note: You can hold shift while rotating to restrict your rotation values, however they can still become illegal. Personally, I (Flame) like to create my model in Blockbench's Block/Item Project because it automatically keeps the rotations legal, then import it into Generic Project.
 
 However, `Bone` has less restriction:
 * Can rotate with no limits
