@@ -10,6 +10,7 @@
   * [Recommended tool](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Recommended-Tool)
   * [Making your first model](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model)
   * [Importing and Exporting](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Importing-and-Exporting)
+  * [Common Mistakes](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Common-Model-Engine-Mistakes]
 
 * Animation
   * [Everything about animating](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Everything-about-animating)
