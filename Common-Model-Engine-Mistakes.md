@@ -17,6 +17,10 @@ Something in the `leather_horse_armor.json` file or `modelengine\models` folder 
 3. Pivot point of a rotated cube causes cube to be outside 7x7x7 limit when unrotated.
 4. Illegal rotation of a cube somewhere. Cubes are limited to 0, 22.5, -22.5, 45, and -45 degree angles. (It cannot be factors of those numbers like 90 or 67.5) Bones are not limited.
 
+#### Black and purple textures
+1. The texture does not exist.
+2. The texture has the wrong name/the model is looking for a texture with the wrong name.
+
 #### Blacked out model parts
 1. The pivot point of the affected bone is too low. All bones are placed on the head slot of an armor stand, location determined by pivot point. When the pivot point is too low, the armor stand is in the ground causing it to turn black. Raising it to about y=0.8 seems to be the minimum height to avoid this.
 
