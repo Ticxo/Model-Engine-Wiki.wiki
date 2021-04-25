@@ -14,7 +14,7 @@ Something in the `leather_horse_armor.json` file or `modelengine\models` folder 
 1. Model parts not existing
 2. Total size of bone exceeds 7x7x7 (in cubes) limit 
 3. Pivot point of a rotated cube causes cube to be outside 7x7x7 limit when unrotated.
-4. Illegal rotation of a cube somewhere. Cubes are limited to 0, 22.5, -22.5, 45, and -45 degree angles. (It cannot be factors of those numbers like 90 or 67.5) Bones are not limited.
+4. Illegal rotation of a cube somewhere. Cubes are limited to 0, 22.5, -22.5, 45, and -45 degree angles. (It cannot be factors of those numbers like 90 or 67.5) Bones are not limited. `This issue can also appear as body parts rotated weirdly.`
 
 #### Black and purple textures
 1. The texture does not exist.
