@@ -1,10 +1,10 @@
 # Animation
-After creating your model, all there is left is adding life to your creation. With the help of Model Engine, you can assign custom idle, walk, and even attack animations.
+Most mobs have animations that breathe life into them. With the help of Model Engine, you can use custom idle, walk, attack, and any other animations you wish.
 
 ## State and Priority
 ### State
 Let's start with the basics.
-In Model Engine, models move according to the states they have. Each model can have multiple states at once. For example, a model can be walking and attacking at the same time. You are not required to create a unique animation for such situations. Model Engine will automatically combine the animations you assigned to both states, and create a new animation.
+With Model Engine, models move according to the states they have. Each model can have multiple states at once. For example, a model can be walking and attacking at the same time. You are not required to create a unique animation for such situations. Model Engine will automatically combine the animations you assigned to both states, and create a new animation.
 ### Priority
 Each state has its priority. The lower the priority, the earlier it is applied to the model, which means it has less effect on the model than those states with higher priority. This is particularly useful when [overriding](https://github.com/Ticxo/Model-Engine-Wiki/wiki/_new#override) states, such as `attack` animation overriding `idle` animation due to its importance.
 
