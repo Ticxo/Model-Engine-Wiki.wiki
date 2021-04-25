@@ -27,16 +27,3 @@ Something in the `leather_horse_armor.json` file or `modelengine\models` folder 
 #### Resource pack not loading
 1. Missing a pack.mcmeta file. Info abut that [here](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Importing-and-Exporting#new-resource-pack).
 2. The resource pack has an extra folder in it before the assets and pack.mcmeta files. For example, `aresourcpack/myresourcepack/assets` would need to be changed to `myresourcepack/assets`.
-
-
-
-
-
-
-
-
-
-
-
-
-Written by flamegirl
