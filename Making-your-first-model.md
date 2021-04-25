@@ -65,8 +65,8 @@ After creating the model, all there is left is assigning a hitbox and eye height
 The `Hitbox` works exactly like how vanilla hitboxes do. You can hit it, shoot arrows at it, and the model will get stuck if trying to pass through a gap too small for it.  
 `Eye Height`, on the other hand, tells Model Engine how tall is the model. When a mob is short, it tends to look up at you. When it is tall, it looks down on you. `Eye Height` allows you to set the exact height of your model so the model looks at you correctly. It is also where the headshot area of the mob will be, so if blocked the mob will suffocate.
 
-You can set both options by creating a bone called `hitbox` with a cube inside. The size of that cube is the hitbox size, and the eye height is the pivot point's Y value of the `hitbox` bone.  
-Due to Minecraft's limitations, the x and z values of the hitbox must be the same. Therefore, Model Engine only reads the X size of the cube, and ignores the Z size. However, the hitbox cube is not restricted by the [cube rules](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#bones-and-cubes), only by **Minecraft's hitbox limit (64x64x64 in blocks)**.  
+Create both by adding a bone called `hitbox` with a cube inside. The size of that cube is the hitbox size, and the eye height is the Y value of the `hitbox` bone's pivot point.  
+Due to Minecraft's limitations, the X and Z values of the hitbox must be the same. Therefore, Model Engine only reads the X size of the cube, and ignores the Z size. The hitbox must also obey **Minecraft's hitbox limit, which is 64x64x64 in blocks (1024x1024x1024 in pixels)**.  
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/ME-Model-5.png)
 
 ## Mounting Point
