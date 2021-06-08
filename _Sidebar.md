@@ -20,3 +20,6 @@
 
 * Citizens Integration
   * [Modeled NPC](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Modeled-NPC)
+
+* API
+  * [Example](https://github.com/elBukkit/ModelEngineSpawner)
