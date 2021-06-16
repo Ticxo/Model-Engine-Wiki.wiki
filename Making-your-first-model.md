@@ -72,6 +72,7 @@ Due to Minecraft's limitations, the X and Z values of the hitbox must be the sam
 ## Mounting Point
 If you want your mob to be rideable, you can set a specific location to mount on. If the passenger is a player, the player can control the model using WASD control.  
 Create an empty bone named `mount` and place it wherever you like. The mount point can be animated, and if it is parented to another bone, it will follow the parent bone. Otherwise, it will follow the base mob.
+>Note: In your mob's MythicMob code you'll want to add `mount=true` or `mt=true` into your model spawning mechanic to enable mounting, then use Model Engine's `mountmodel` mechanic instead of MythicMob's `mount` mechanic for mounting the model. (Don't worry about this part until you get to coding!)
 
 ## Hand Item
 Sometimes you would like items to be synced in your model.  
