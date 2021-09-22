@@ -15,7 +15,7 @@ Apply the model to the target entity.
 | lockpitch  | lp, lpitch    | Should the model's pitch be locked       | false          |
 | lockyaw    | ly, lyaw      | Should the model's yaw be locked         | false          |
 ### Example
-`- model{m=kindletronsr;d=false;n=true;driver=true;ride=true} @self ~onSpawn`
+`- model{m=kindletronsr;d=false;n=true;driver=true;ride=true} @self ~onSpawn`  
 This will apply the model to the caster when it spawns. It will also set a few conditions. Such as disabling damage tint, enabling the nametag, and allowing a driver and passengers to mount the model.
 
 ***
@@ -47,6 +47,10 @@ If the model has driver/passenger bones, mount entities to those bones.
 | mode        | m        | What mount mode should the mounted entity use<br>Walking: WASD ground controller<br>Flying: WASD aerial controller<br>Force_Walking: Same as Walking, but mounted entity cannot dismount<br>Force_Flying: Same as Flying, but mounted entity cannot dismount | walking |
 | pbone       | p        | Not Driver: A list of seats searched when mounting entities<br>Format: pbone=seat1,seat2,seat3<br>If force is not enabled, this will fill all the seats until no more passengers can be mounted.                                                            |         |
 ### Example
+`- mountmodel{mode=flying} @trigger ~onInteract`  
+Mount the player to the mount point when right-clicked, and gives the player flying control. If there is already a driver, it will not do anything.  
+`- mountmodel{driver=false;mode=force;pbone=seat1,seat2,seat3,seat4;dmg=true} @PIR{r=5} ~onDamaged`  
+MOunt 4 players within a 5 blocks radius to seat1-4 when damaged. Players could not sneak to dismount, but they can hit the mount.
 
 ***
 
@@ -57,6 +61,8 @@ Dismount the target from the model.
 | driver    | d, drive | Is this mechanic dismounting a driver                                                             | true    |
 | pbone     | p        | Not Driver: A list of seats searched when dismounting entities<br>Format: pbone=seat1,seat2,seat3 |         |
 ### Example
+`- dismountmodel{p=seat1} @ModelPassengers{p=seat1} ~onTimer:100`  
+Dismount any entities on seat1 every 100 ticks.
 
 ***
 
@@ -66,6 +72,8 @@ Dismount all passengers on the model. To dismount a driver, see [DismountModel](
 |-----------|---------|---------------------------------------------------------------------------------------|---------|
 | pbone     | p       | A list of seats searched when dismounting entities<br>Format: pbone=seat1,seat2,seat3 |         |
 ### Example
+`- dismountall{p=seat1,seat2,seat3,seat4} @self ~onDamaged`  
+Dismount all passengers on seat1-4 when damaged.
 
 ***
 
@@ -78,7 +86,7 @@ Tint certain parts of the model to said color. Damage tint will not reset this t
 | color      | c                | The color in hex<br>Format: `FFFFFF`/`#FFFFFF`                                                                                                                                                         | FFFFFF  |
 | exactmatch | em, exact, match | Does the part need to match the partid completely<br>If set to false, this will tint all parts with IDs containing partid<br>Example: pid=arm;em=false<br>This will tint both leftarm and rightarm | true    |
 ### Example
-`- tint{m=kindletronsr;pid=arm;em=false;c=FF0000} @self ~onAttack`
+`- tint{m=kindletronsr;pid=arm;em=false;c=FF0000} @self ~onAttack`  
 This will tint both arms of the model when the mob attacks. Since `em=false`, any bone with IDs containing `arm` (right_arm / left_arm) will be tinted.
 
 ***
@@ -92,8 +100,8 @@ Enchant or disenchant certain parts of the model.
 | enchant    | en               | Is this mechanic enchanting part or disenchanting                                                                                                                                                  | true    |
 | exactmatch | em, exact, match | Does the part need to match the partid completely<br>If set to false, this will tint all parts with IDs containing partid<br>Example: pid=arm;em=false<br>This will tint both leftarm and rightarm | true    |
 ### Example
-`- enchant{m=kindletronsr;pid=arm;en=true;em=false} @self ~onDamaged =50%`
-This will enchant both of the model's arms, when the mob falls below 50% HP. Take note that `em=false`, meaning any bone with IDs containing `arm` (right_arm / left_arm) will be enchanted!
+`- enchant{m=kindletronsr;pid=arm;en=true;em=false} @self ~onDamaged =50%`  
+This will enchant both of the model's arms, when the mob falls below 50% HP. Since `em=false`, any bone with IDs containing `arm` (right_arm / left_arm) will be enchanted.
 
 ***
 
@@ -104,7 +112,7 @@ Macro mechanic for adding and removing models at the same time.
 | modelid    | m, mid, model    | The model being removed     |         |
 | newmodelid | n, nid, newmodel | The new model being applied |         |
 ### Example
-`- swapmodel{m=kindletronjr;nid=kindletronsr} @self ~onDamaged =50%`
+`- swapmodel{m=kindletronjr;nid=kindletronsr} @self ~onDamaged =50%`  
 This will change the entire model of the existing mob when it falls below 50% HP.
 
 ***
@@ -118,7 +126,7 @@ Set the part to display a part from a different model. This will not change the 
 | newmodelid | nm, nmid, newmodel | The model of the new part        |         |
 | newpartid  | np, npid, newpart  | The new part id replacing partid |         |
 ### Example
-`- changepart{m=kindletronjr;pid=left_arm;nm=kindletronsr;npid=left_arm} @self ~onSpawn`
+`- changepart{m=kindletronjr;pid=left_arm;nm=kindletronsr;npid=left_arm} @self ~onSpawn`  
 This will change Kindletron Jr's left arm to Kindletron Sr's left arm when it spawns. Yes, you can mix & match parts from different models with this mechanic! Note that the location of a bone cannot change, therefore in this example, Kindletron Jr would have one giant floating arm!
 
 ***
@@ -134,6 +142,10 @@ Add or remove a part of a different model to the targeted model. This will creat
 | customid   | c, cid             | Optional: Give the substitution a unique part id<br>Afterwards, when manupulating this part, this id can be used |         |
 | remove     | r                  | Is this mechanic removing a part                                                                                 |         |
 ### Example
+`- submodel{model=kindletronjr;part=right_hand;submodel=weapons;subpart=whip;customid=kindle_whip} @self ~onAttack`  
+Create the whip part and its children from `weapons`, name the whip bone `kindle_whip`, and set `right_hand` as the whip's parent when attacking.  
+`- submodel{model=kindletronjr;subpart=kindle_whip;remove=true} @self ~onDamaged`  
+Remove `whip` from kindletronjr using custom id `kindle_whip` when damaged.
 
 ***
 
@@ -143,7 +155,7 @@ Create a statue of the model. This model will no longer be able to change or mov
 |------------|--------------------|----------------------------------|---------|
 | modelid    | m, mid, model      | The targeted model               |         |
 ### Example
-`- petrify{m=kindletronjr} @self ~onDeath`
+`- petrify{m=kindletronjr} @self ~onDeath`  
 This will create a statue of Kindletron Jr when he dies. Note that petrify does kill the mob that the model is "riding" on, with no way of removing it!
 
 ***
@@ -156,7 +168,7 @@ Set the default state to a different state. This is for changing automatic state
 | type      | t             | The targeted default state<br>Available default states: IDLE, WALK, JUMP, DEATH |         |
 | state     | s             | The new default state                                                           |         |
 ### Example
-`- defaultstate{m=kindletronjr;t=walk;s=run} @self ~onDamaged`
+`- defaultstate{m=kindletronjr;t=walk;s=run} @self ~onDamaged`  
 This will set Kindletron Jr's walking animation to a running animation. This is very useful when combined with stance & auras! I personally use this when passive mobs "flee" from the player, then run another `defaultstate` mechanic after the mob has disengaged from combat.
 
 ***
@@ -168,7 +180,7 @@ Set the maximum head rotation before rotating the body. This effect can be seen 
 | modelid   | m, mid, model | The targeted model                                            |         |
 | clamp     | c, angle      | The maximum head rotation before the body moves with the head | 50      |
 ### Example
-`- bodyclamp{m=kindletronsr;c=10} @self ~onSpawn`
+`- bodyclamp{m=kindletronsr;c=10} @self ~onSpawn`  
 This will set the amount of rotation limit of the "neck" before the body begins to rotate with it. Note how all mobs in Minecraft have neck rotations, before also moving their body to follow the player!
 
 ***
@@ -179,7 +191,7 @@ Set the name displayed on the name tag of the model.
 |-----------|---------|----------------|---------|
 | name      |         | The name! Duh! |         |
 ### Example
-`- setmodelname{n=Icantbelievethisoneneedsanexample}`
+`- setmodelname{n=Icantbelievethisoneneedsanexample}`  
 This will set the model's display name. You know, the one above the mob's head! Seriously you're still reading this?
 
 ***
@@ -190,7 +202,7 @@ Set the visibility of the name tag of the model.
 |-----------|---------|--------------------------------|---------|
 | visible   | v       | The visibility of the name tag | false   |
 ### Example
-`- setmodelnamevisible{v=false} @self ~onDamaged =10%`
+`- setmodelnamevisible{v=false} @self ~onDamaged =10%`  
 This will hide the model's nametag when it falls below 10% HP.
 
 ***
@@ -202,7 +214,7 @@ Disguise the targeted player to the model.
 | modelid   | m, mod, model | The model id of the disguise          |         |
 | seeself   | s, see        | Can the player see their own disguise | true    |
 ### Example
-`- disguise{m=kindletronjr;s=true} @trigger ~onInteract`
+`- disguise{m=kindletronjr;s=true} @trigger ~onInteract`  
 This will disguise the player as a Model Engine model.
 
 ***
@@ -212,7 +224,7 @@ Remove the model disguise of the targeted player.
 | Attribute | Aliases       | Description                           | Default |
 |-----------|---------------|---------------------------------------|---------|
 ### Example
-`- undisguise @trigger ~onInteract`
+`- undisguise @trigger ~onInteract`  
 This will clear a player's Model Engine disguise.
 
 ***
@@ -224,7 +236,7 @@ Lock the pitch and yaw rotation of the model.
 | lockpitch | lp, lpitch | Should the pitch be locked | No change |
 | lockyaw   | ly, lyaw   | Should the yaw be locked   | No change |
 ### Example
-`- lockhead{lp=true} @self ~onInteract`
+`- lockhead{lp=true} @self ~onInteract`  
 This will lock the pitch of the model's head when right-clicked.
 
 ***
@@ -235,10 +247,14 @@ Force a part of the model to be child bone of another part. This will not create
 
 | Attribute | Aliases       | Description                      | Default |
 |-----------|---------------|----------------------------------|---------|
-| modelid   | m, mod, model | The model id of the model        |         |
+| modelid   | m, mid, model | The model id of the model        |         |
 | parent    | p             | The new parent of the child part |         |
 | child     | c             | The targeted child part          |         |
 ### Example
+`- changeparent{model=guard;parent=left_hand_attach;child=sword} ~onEnterCombat`  
+Make the guard hold the sword with their left hand when in combat, and  
+`- changeparent{model=guard;parent=sheath_attach;child=sword} ~onDropCombat`  
+Make the guard put the sword back into their sheath.
 
 ***
 
@@ -250,7 +266,5 @@ Set the visibility of a part of the model. This will not remove or add any part.
 | partid     | p, pid, part  | The targeted part          |         |
 | visibility | v, visible    | Should the part be visible | false   |
 ### Example
-`- partvisibility{m=kindletronsr;p=right_arm;v=false} @self ~onDamaged =20%`
+`- partvisibility{m=kindletronsr;p=right_arm;v=false} @self ~onDamaged =20%`  
 This will make Kindletron Sr's right arm disappear when he goes below 20% health.
-
-***
