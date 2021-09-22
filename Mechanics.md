@@ -204,7 +204,9 @@ Lock the pitch and yaw rotation of the model.
 ***
 
 ## ChangeParent
-Force a part of the model to be child bone of another part. This will not create any new part.
+Force a part of the model to be child bone of another part. This will not create any new part.    
+> Note: The part would still be using the offset from its old parent.
+
 | Attribute | Aliases       | Description                      | Default |
 |-----------|---------------|----------------------------------|---------|
 | modelid   | m, mod, model | The model id of the model        |         |
