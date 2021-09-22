@@ -17,6 +17,8 @@
 
 * Mythic Mobs Integration
   * [Mechanics](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics)
+  * [Targeters](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Targeters)
+  * [Conditions](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Conditions)
 
 * Citizens Integration
   * [Modeled NPC](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Modeled-NPC)
