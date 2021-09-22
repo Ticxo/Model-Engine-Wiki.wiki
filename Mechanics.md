@@ -64,7 +64,7 @@ Dismount the target from the model.
 ***
 
 ## DismountAll
-Dismount all passengers on the model. To dismount a driver, see DismountModel.
+Dismount all passengers on the model. To dismount a driver, see [DismountModel](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#dismountmodel).
 | Attribute | Aliases | Description                                                                           | Default |
 |-----------|---------|---------------------------------------------------------------------------------------|---------|
 | pbone     | p       | A list of seats searched when dismounting entities<br>Format: pbone=seat1,seat2,seat3 |         |
