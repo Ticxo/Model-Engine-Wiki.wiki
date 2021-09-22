@@ -1,6 +1,3 @@
-# Mechanics
-Currently, you can only view models through Mythic Mobs, a plugin that edits mob behavior.  
-
 ## Model
 Apply the model to the target entity.
 | Attribute  | Aliases       | Description                              | Default        |
