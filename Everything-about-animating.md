@@ -37,6 +37,8 @@ Animating in BlockBench is pretty straightforward. However, there are a few key 
 * FPS
   * Since Minecraft updates 20 times per second (0.05s per tick), all animations will run at 20 fps, and all keyframes must be spaced at least 0.05 seconds away.
   * You can configure the snap option in BlockBench by changing the Animation Snap option to 20, located under File/Settings/Snapping. The timeline slider would then move at 0.05 intervals.
+* Keyframe Types
+  * Both linear and smooth keyframe can be used.
 
 Let's add some animations to the model we made before. 
 #### idle [Loop]
