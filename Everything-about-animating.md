@@ -5,6 +5,9 @@ Most mobs have animations that breathe life into them. With the help of Model En
 ### State
 Let's start with the basics.
 With Model Engine, models move according to the states they have. Each model can have multiple states at once. For example, a model can be walking and attacking at the same time. You are not required to create a unique animation for such situations. Model Engine will automatically combine the animations you assigned to both states, and create a new animation.
+#### Default states
+Default states are states automatically handled and played by Model Engine.  
+Currently, there are 4 default states: `idle`, `walk`, `jump`, and `death`.
 ### Priority
 Each state has its priority. The lower the priority, the earlier it is applied to the model, which means it has less effect on the model than those states with higher priority. This is particularly useful when [overriding](https://github.com/Ticxo/Model-Engine-Wiki/wiki/_new#override) states, such as `attack` animation overriding `idle` animation due to its importance.
 
