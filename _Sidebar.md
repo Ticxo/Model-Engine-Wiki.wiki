@@ -9,10 +9,15 @@
 * Modeling
   * [Recommended tool](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Recommended-Tool)
   * [Making your first model](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model)
-    * Bones & Cubes
-    * Bones & Cubes
-    * Bones & Cubes
-    * Bones & Cubes
+    * [Bones & Cubes](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#bones-and-cubes)
+    * [Parenting](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#parenting)
+    * [Pivot Point](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#pivot-point)
+    * [Head Rotation](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#head-rotation)
+    * [Hitbox & Eye Height](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#hitbox-and-eye-height)
+    * [Multi-hitbox](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#multi-hitbox)
+    * [Mounting](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#driver--passenger-points)
+    * [Hand Item](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#hand-item)
+    * [Exporting](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#saving-generic-project-recommended)
   * [Importing and Exporting](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Importing-and-Exporting)
   * [Common Mistakes](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Common-Model-Engine-Mistakes)
 
