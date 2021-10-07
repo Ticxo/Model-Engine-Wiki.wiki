@@ -23,6 +23,7 @@
 
 * Animation
   * [Everything about animating](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Everything-about-animating)
+    * [Custom Animation](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#state)
 
 * Mythic Mobs Integration
   * [Mechanics](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics)
