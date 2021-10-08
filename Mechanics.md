@@ -9,13 +9,13 @@ Apply the model to the target entity.
 | invisible  | i, invis      | Should the base entity be invisible      | true           |
 | damagetint | d, tint       | Should the model flash red when damaged  | true           |
 | nametag    | n, name       | Should the name tag be shown             | false          |
-| driver     |               | Can this model be driven                 | false          |
+| drive      |               | Can this model be driven                 | false          |
 | ride       |               | Can this model have passengers           | false          |
 | mode       |               | What animation mode should it use        | Config default |
 | lockpitch  | lp, lpitch    | Should the model's pitch be locked       | false          |
 | lockyaw    | ly, lyaw      | Should the model's yaw be locked         | false          |
 ### Example
-`- model{m=kindletronsr;d=false;n=true;driver=true;ride=true} @self ~onSpawn`  
+`- model{m=kindletronsr;d=false;n=true;drive=true;ride=true} @self ~onSpawn`  
 This will apply the model to the caster when it spawns. It will also set a few conditions. Such as disabling damage tint, enabling the nametag, and allowing a driver and passengers to mount the model.
 
 ***
