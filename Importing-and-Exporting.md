@@ -7,10 +7,10 @@ You can uncheck this option by heading to `Files/Project` and select `Per-face U
 
 ## Importing
 
-### Importing Generic Project
+### Importing Generic Project (Most common method)
 Put your .bbmodel file (contains model, textures, and animations) into your `plugins/ModelEngine/blueprints` folder. That's it! That's why this is the recommended format to use.
 
-### Importing Bedrock Project
+### Importing Bedrock Project (Depreciated / old method)
 Put your .json file (model) into `plugins/Model Engine/blueprints`.
 
 Put your .png file (texture) into `plugins/ModelEngine/resource pack/assets/modelengine/textures/entity`.
