@@ -1,5 +1,5 @@
 ## ModelPart
-Tell the model to start or stop playing an animation.
+Target the locations of parts.
 | Attribute  | Aliases          | Description                                                                                                                                                                                                       | Default |
 |------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | modelid    | m, mid, model    | The targeted model                                                                                                                                                                                                |         |
