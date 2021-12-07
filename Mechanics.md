@@ -62,7 +62,7 @@ Dismount the target from the model.
 | driver    | d, drive | Is this mechanic dismounting a driver                                                             | true    |
 | pbone     | p        | Not Driver: A list of seats searched when dismounting entities<br>Format: pbone=seat1,seat2,seat3 |         |
 ### Example
-`- dismountmodel{p=seat1} @ModelPassengers{p=seat1} ~onTimer:100`  
+`- dismountmodel{p=seat1} @self ~onTimer:100`  
 Dismount any entities on seat1 every 100 ticks.
 
 ***
