@@ -8,15 +8,16 @@ Apply the model to the target entity.
 | killowner  | ko            | Remove: Should the base entity be killed | true           |
 | invisible  | i, invis      | Should the base entity be invisible      | true           |
 | damagetint | d, tint       | Should the model flash red when damaged  | true           |
-| nametag    | n, name       | Should the name tag be shown             | false          |
+| nametag    | n, name       | The tag bone used to display the name    |                |
 | drive      |               | Can this model be driven                 | false          |
 | ride       |               | Can this model have passengers           | false          |
 | mode       |               | What animation mode should it use        | Config default |
 | lockpitch  | lp, lpitch    | Should the model's pitch be locked       | false          |
 | lockyaw    | ly, lyaw      | Should the model's yaw be locked         | false          |
+| step       | s             | The step height of the model.            | 0.5            |
 ### Example
-`- model{m=kindletronsr;d=false;n=true;drive=true;ride=true} @self ~onSpawn`  
-This will apply the model to the caster when it spawns. It will also set a few conditions. Such as disabling damage tint, enabling the nametag, and allowing a driver and passengers to mount the model.
+`- model{m=kindletronsr;d=false;n=nametag;drive=true;ride=true;step=3} @self ~onSpawn`  
+This will apply the model to the caster when it spawns. It will also set a few conditions. Such as disabling damage tint, displaying the name on a bone named `nametag`, allowing a driver and passengers to mount the model, and letting the model step up blocks up to 3 blocks tall automatically.
 
 ***
 
@@ -186,25 +187,28 @@ This will set the amount of rotation limit of the "neck" before the body begins 
 
 ***
 
-## SetModelName
+## SetModelTag
 Set the name displayed on the name tag of the model.
-| Attribute | Aliases | Description    | Default |
-|-----------|---------|----------------|---------|
-| name      |         | The name! Duh! |         |
+| Attribute | Aliases | Description                        | Default |
+|-----------|---------|------------------------------------|---------|
+| bone      | b       | The selected bone                  |         |
+| name      | t       | The name, or a placeholder string  |         |
+| visible   | v       | The visibility of the name tag     | true    |
 ### Example
-`- setmodelname{n=Icantbelievethisoneneedsanexample}`  
-This will set the model's display name. You know, the one above the mob's head! Seriously you're still reading this?
+`- setmodeltag{bone=hp_bar;name=<caster.hp>} @self ~onSpawn`  
+This will find a nametag bone called `hp_bar` and set it to display the caster's HP on spawn. The value would update automatically without ~onTimer trigger.
 
 ***
 
-## SetModelNameVisible
+## SetModelTagVisible
 Set the visibility of the name tag of the model.
 | Attribute | Aliases | Description                    | Default |
 |-----------|---------|--------------------------------|---------|
+| bone      | b       | The selected bone              |         |
 | visible   | v       | The visibility of the name tag | false   |
 ### Example
-`- setmodelnamevisible{v=false} @self ~onDamaged =10%`  
-This will hide the model's nametag when it falls below 10% HP.
+`- setmodeltagvisible{b=enrage_tag;v=false} @self ~onDamaged =10%`  
+This will hide the model's enraged status tag when it falls below 10% HP.
 
 ***
 
@@ -266,6 +270,7 @@ Set the visibility of a part of the model. This will not remove or add any part.
 | modelid    | m, mod, model | The model id of the model  |         |
 | partid     | p, pid, part  | The targeted part          |         |
 | visibility | v, visible    | Should the part be visible | false   |
+| exactmatch | em, exact, match | Does the part need to match the partid completely<br>If set to false, this will change the visibility of all parts with IDs containing partid<br>Example: pid=arm;em=false<br>This will select both leftarm and rightarm | true    |
 ### Example
 `- partvisibility{m=kindletronsr;p=right_arm;v=false} @self ~onDamaged =20%`  
 This will make Kindletron Sr's right arm disappear when he goes below 20% health.
