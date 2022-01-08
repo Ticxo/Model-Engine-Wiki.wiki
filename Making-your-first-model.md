@@ -83,16 +83,29 @@ You can also create multiple passenger seats for other players/mobs to mount on.
 Create an empty bone and place it wherever you like, then add `p_` in front of the bone name. The passenger point can be animated, and if it is parented to another bone, it will follow the parent bone. Otherwise, it will follow the base mob.  
 >Note: Same as the driver seat, you should add `ride=true` in your model spawning mechanic, and use `mountmodel{driver=false}` to mount your entity.
 
+## Name tags
+To display the name of the model, or add an HP bar on top, you would need a name tag bone.  
+Each model can have as many name tag bones as you need. They don't need to be centered, and they can have animations.  
+To create a name tag bone, add `tag_` in front of the bone name.
+
 ## Hand Item
 Sometimes you would like items to be synced in your model.  
 You can do so by creating a bone and add either `ir_` or `il_` to the front, which represents the right item and the left item respectively.
 > Note: The displayed item **IS NOT** displayed using the right and left hand, but rather the head slot. It might sound counter-intuitive, but this preserves animation accuracy.
+
+## Segments
+> Caution: This feature is still experimental. No animations would be played to segmented bones.
+
+The Destroyer from Terraria; Naga boss from Twilight Forrest; a centipede.  
+These are a few of many examples out there that require some sort of procedural animation to be realistic, and you can do so with segmented bone.  
+Convert a bone from normal to segmented by adding `seg_` in front of the bone name.
 
 ## Saving Generic Project (Recommended)
 After creating a model, you'll want to save it of course! Make sure you are using the correct format.
 Save the model, texture, and animations by clicking `Files/Save Project`. It should be saved under the `.bbmodel` format.
 > ![](https://github.com/Ticxo/Model-Engine-Wiki/blob/master/wiki/modeling/exporting.png)
 ## Saving Bedrock Project
+### **Deprecated. Last supported version: R2.2.0**  
 Save the model by clicking `Files/Save Model`. It should be saved under the `.json` format. It will want to have a .geo too, but it is unnecessary and should be removed. The texture can be saved by right clicking on it in the `TEXTURES` window and pressing `Save as`. The animations can be saved by going into the Animation tab and clicking `Animation/Save all Animations` You can also just press Ctrl+S to save all of these.
 
 That's it! You have created your first model!
