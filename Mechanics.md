@@ -192,10 +192,10 @@ Set the name displayed on the name tag of the model.
 | Attribute | Aliases | Description                        | Default |
 |-----------|---------|------------------------------------|---------|
 | bone      | b       | The selected bone                  |         |
-| name      | t       | The name, or a placeholder string  |         |
+| tag       | t       | The name, or a placeholder string  |         |
 | visible   | v       | The visibility of the name tag     | true    |
 ### Example
-`- setmodeltag{bone=hp_bar;name=<caster.hp>} @self ~onSpawn`  
+`- setmodeltag{bone=hp_bar;tag=<caster.hp>} @self ~onSpawn`  
 This will find a nametag bone called `hp_bar` and set it to display the caster's HP on spawn. The value would update automatically without ~onTimer trigger.
 
 ***
