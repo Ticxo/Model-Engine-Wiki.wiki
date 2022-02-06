@@ -300,7 +300,7 @@ Configure the interaction between a sub-hitbox and the base mob.
 | pass      |               | Percentage of damage passed to base mob.<br>If value > 0, attack and interact remain.<br>If value <= 0, attack and interact would be canceled. | 1       |
 ### Example
 `- hitboxconfig{m=kindletronsr;p=b_right_arm;pass=0.5;delay=1} @self ~onSpawn`  
-This will make the right arm hitbox transfer only 50% of the damage received. However, if a mythic mob is bound using BindHitbox, the mythic mob would take full damage.  
+This will make the right arm hitbox transfer only 50% of the damage received. However, if a mythic mob is bound using [BindHitbox](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#bindhitbox), the mythic mob would take full damage.  
 Add a delay to the mechanic to ensure the bone is correctly initialized.
 
 ***
