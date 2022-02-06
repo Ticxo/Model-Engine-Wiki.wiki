@@ -274,3 +274,45 @@ Set the visibility of a part of the model. This will not remove or add any part.
 ### Example
 `- partvisibility{m=kindletronsr;p=right_arm;v=false} @self ~onDamaged =20%`  
 This will make Kindletron Sr's right arm disappear when he goes below 20% health.
+
+***
+
+## BindHitbox
+Spawn a mythic mob and bind that mob to a specific sub-hitbox.
+| Attribute | Aliases       | Description                            | Default  |
+|-----------|---------------|----------------------------------------|----------|
+| modelid   | m, mid, model | The model id of the sub-hitbox         |          |
+| partid    | p, pid, part  | The id of the sub-hitbox               |          |
+| type      | t, mob, m     | The mythic mob bound to the sub-hitbox | SKELETON |
+### Example
+`- bindhitbox{m=kindletronsr;p=b_right_arm;t=KindletronSR_RightArmHitbox} @self ~onSpawn`  
+This will summon a mythic mob that represents Kindletron Sr's right arm sub-hitbox. All triggers would work separately from the base mob.  
+To target the base mob from the sub-hitbox mob, use @Parent targeter.
+
+***
+
+## HitboxConfig
+Configure the interaction between a sub-hitbox and the base mob.
+| Attribute | Aliases       | Description                                                                                                                                    | Default |
+|-----------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| modelid   | m, mid, model | The model id of the sub-hitbox                                                                                                                 |         |
+| partid    | p, pid, part  | The id of the sub-hitbox                                                                                                                       |         |
+| pass      |               | Percentage of damage passed to base mob.<br>If value > 0, attack and interact remain.<br>If value <= 0, attack and interact would be canceled. | 1       |
+### Example
+`- hitboxconfig{m=kindletronsr;p=b_right_arm;pass=0.5;delay=1} @self ~onSpawn`  
+This will make the right arm hitbox transfer only 50% of the damage received. However, if a mythic mob is bound using BindHitbox, the mythic mob would take full damage.  
+Add a delay to the mechanic to ensure the bone is correctly initialized.
+
+***
+
+## RemapModel
+Remap a new model to the current model, part by part.
+| Attribute  | Aliases          | Description                                                         | Default |
+|------------|------------------|---------------------------------------------------------------------|---------|
+| modelid    | m, mid, model    | The model id of the current model                                   |         |
+| newmodelid | n, nid, newmodel | The model id of the new model                                       |         |
+| map        |                  | (Optional) The model if of a map used to map from newmodel to model |         |
+### Example
+`- remapmodel{m=kindletronsr;n=kindletronsr_enraged} @self ~onDamaged =20%`  
+This will enrage Kindletron Sr and change the appearance of the model. However, all the animations are still using the old model.  
+If you wish to remap again, please use the initial model id as `modelid`. In this scenario, it would be `kindletronsr`, not `kindletronsr_enraged`.
