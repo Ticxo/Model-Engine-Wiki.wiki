@@ -15,6 +15,7 @@ Apply the model to the target entity.
 | lockpitch  | lp, lpitch    | Should the model's pitch be locked       | false          |
 | lockyaw    | ly, lyaw      | Should the model's yaw be locked         | false          |
 | step       | s             | The step height of the model.            | 0.5            |
+| radius     | rad           | View radius of the model, in blocks.<br>Any value less than or equal to 0 has no effect.| 0              |
 ### Example
 `- model{m=kindletronsr;d=false;n=nametag;drive=true;ride=true;step=3} @self ~onSpawn`  
 This will apply the model to the caster when it spawns. It will also set a few conditions. Such as disabling damage tint, displaying the name on a bone named `nametag`, allowing a driver and passengers to mount the model, and letting the model step up blocks up to 3 blocks tall automatically.
