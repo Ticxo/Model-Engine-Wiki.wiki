@@ -15,7 +15,7 @@
     * [Head Rotation](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#head-rotation)
     * [Hitbox & Eye Height](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#hitbox-and-eye-height)
     * [Multi-hitbox](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#multi-hitbox)
-      * [Oriented Bound Box](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model/_edit#oriented-bounding-box)
+      * [Oriented Bound Box](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#oriented-bounding-box)
     * [Mounting](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#driver--passenger-points)
     * [Name tag](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#name-tags)
     * [Hand Item](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Making-your-first-model#hand-item)
