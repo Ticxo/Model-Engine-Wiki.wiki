@@ -72,7 +72,12 @@ Due to Minecraft's limitations, the X and Z values of the hitbox must be the sam
 ## Multi-hitbox
 R2.2.0 has a new feature that allows you to add sub-hitboxes to the model. They are like the normal hitbox mentioned above, but cannot collide with blocks and take suffocation damage. These hitboxes would act like bones and follow their parent, however, they will not rotate with the parent bone, and they must still be square-based.
 
-Create a sub-hitbox by adding a bone starting with `b_` and a cube inside. The size of the cube is the hitbox size. Same as the normal hitbox, it must obey Minecraft's hitbox limit, and X and Z values must be the same.
+Create a sub-hitbox by adding a bone starting with `b_` and a cube inside. The size of the cube is the hitbox size. Same as the normal hitbox, it must obey Minecraft's hitbox limit, and X and Z values must be the same. 
+
+### Oriented Bounding Box
+R2.5.0 added a new type of bounding box for your sub-hitboxes. In Minecraft, basically all hitboxes are Axis Aligned Bounding Box, or AABB. These bounding boxes are easier to calculate, hence they cannot be rotated. Meanwhile, Oriented Bounding Box, or OBB, are AABB with the ability to be rotated. These hitboxes would act the same as normal sub-hitboxes, but they can rotate with the parent bone, and they can be any size.
+
+Similar to a normal sub-hitbox, create a bone with a cube inside, but the bone name starts with `ob_`, and unlike normal hitboxes, your cube can be any size you want, meaning the X and Z values can be different.
 
 ## Driver & Passenger Point(s)
 If you want your mob to be controllable, you can set a specific location to mount on.  
