@@ -5,6 +5,13 @@ Creating a VFX model is the same as creating a normal entity model. With that be
 
 ![vfx_demo](https://user-images.githubusercontent.com/41558177/158108197-615e1431-819f-4fd8-8f79-1d1f44d1931d.gif)
 
+# Why use VFX?
+Before this system is introduced, adding custom VFX is a pain for both the pack maker and the user. The pack maker needs to create a separate resource pack and assign a custom model data ID to an item model that hopefully nobody is using, especially when they are tinted. If the buyer finds a conflict between the packs, they have to painstakingly move all the IDs to a different model or offset the IDs themselves, then change all the mechanics using that custom model data ID.
+
+So why not let Model Engine handle all of that?
+
+Not only will you always get a spot to make your VFX colorable, but the assets are also generated from the bbmodel, just like the entity models. Plus, since the VFX is referenced using a part ID, the custom model data IDs are recorded and handled by Model Engine, no more remembering and changing IDs. Furthermore, you get all the benefits of using a Model Engine model, where your VFX would be following your projectiles accurately without delays, and you have advanced controls over how the VFX moves and rotates. Finally, because of how manual this system is, it does not affect server performance at all.
+
 # Mechanic
 ## VFX
 Set the VFX of the mob.  
