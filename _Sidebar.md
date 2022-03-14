@@ -30,6 +30,7 @@
 
 * Mythic Mobs Integration
   * [Mechanics](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics)
+    * [VFX](https://github.com/Ticxo/Model-Engine-Wiki/wiki/VFX)
   * [Targeters](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Targeters)
   * [Conditions](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Conditions)
 
