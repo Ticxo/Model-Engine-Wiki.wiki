@@ -53,7 +53,7 @@ If the model has driver/passenger bones, mount entities to those bones.
 `- mountmodel{mode=flying} @trigger ~onInteract`  
 Mount the player to the mount point when right-clicked, and gives the player flying control. If there is already a driver, it will not do anything.  
 `- mountmodel{driver=false;mode=force;pbone=seat1,seat2,seat3,seat4;dmg=true} @PIR{r=5} ~onDamaged`  
-MOunt 4 players within a 5 blocks radius to seat1-4 when damaged. Players could not sneak to dismount, but they can hit the mount.
+Mount 4 players within a 5 blocks radius to seat1-4 when damaged. Players could not sneak to dismount, but they can hit the mount.
 
 ***
 
