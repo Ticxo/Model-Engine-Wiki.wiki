@@ -23,7 +23,7 @@ This is in no way an effort to try to prove which plugin is better. ItemsAdder i
 | Multi-Nametag | ❌ | ✅ |
 | Multi-Hitbox | ❌ | ✅ |
 | MythicMobs Integration | 3 Mechanics (1 mechanic but does 3 things):<br>Apply model<br>Play & Stop animation<br>Override default animation | 30+ Mechanics<br>Apply & Remove model<br>Play & Stop animation<br>Override default animations<br>Mount & Dismount model<br>Set, Show & Hide nametags<br>Color & Enchant model<br>Disguise & Un-disguise player<br>Combine, Remove, Show & Hide bones<br>Bone parent swapping<br>Create statues<br>Advance Multi-hitbox configuration<br>Instant model variant swapping<br>10+ VFX-related mechanics |
-| ❌n-Entity Model Related Features | ✅ | ❌ |
+| Non-Entity Model Related Features | ✅ | ❌ |
 | Packet Amount<br>(Lower the better) | 16-boned model x25<br>[Level at 23k packets per second](https://www.youtube.com/watch?v=dF0-Qg_3bIA) | 16-boned model x25<br>[Mode A: Level at 12k packets per second](https://www.youtube.com/watch?v=lfWuE3Cce5o)<br>[Mode B: Level at 7k packets per second](https://www.youtube.com/watch?v=hX8jSA_USTE) |
 | Procedrual Animation<br>(Realtime calculations) | ❌ | ✅ |
 | Resource Pack Generation | ✅ | ✅ |
