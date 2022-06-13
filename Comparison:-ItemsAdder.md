@@ -3,7 +3,7 @@ This is in no way an effort to try to prove which plugin is better. ItemsAdder i
 
 ***
 
-| Features (A-Z) | ItemsAdder | Model Engine |
+| Attributes (A-Z) | ItemsAdder | Model Engine |
 |---|:---:|:---:|
 | Animation Accuracy | ![ia_accuracy](https://user-images.githubusercontent.com/41558177/173291922-04d6523e-0042-4370-b093-aadab72eee69.gif) | ![meg_accuracy](https://user-images.githubusercontent.com/41558177/173291956-2aaf98d6-826a-4994-87d6-3d8561cf1083.gif) |
 | Animation Blending<br>(Transition between animations) | No | Yes |
