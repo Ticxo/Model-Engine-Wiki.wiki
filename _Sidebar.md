@@ -5,6 +5,7 @@
 * Model Engine
   * [Configuration](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Configuration)
   * [Commands and Permission](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Commands-and-Permission)
+  * [Comparison: ItemsAdder](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Comparison:-ItemsAdder)
 
 * Modeling
   * [Recommended tool](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Recommended-Tool)
