@@ -14,7 +14,7 @@ This is in no way an effort to try to prove which plugin is better. ItemsAdder i
 | Configurable Tint Item | ❌<br>(Potion by default) | ✅<br>(Leather Horse Armor by default)<br>(All leather armor except helmet, all potions and tipped arrow) |
 | Cost | €17.95<br>($24.14, 12th June 2022) | $18.99 |
 | Effect Keyframes<br>(Keyframes for particle and sound effects) | ✅ | ❌ |
-| Hand item diplay | ✅ | ✅* <br>(head display) |
+| Hand Item Display | ✅ | ✅* <br>(head display) |
 | Head Position | Must be centered | Can be in any position |
 | Inverse Kinematics | ❌ | ✅* <br>(only segmented) |
 | Model Disguise | ❌ | ✅ |
