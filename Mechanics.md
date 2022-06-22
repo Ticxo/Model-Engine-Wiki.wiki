@@ -308,11 +308,11 @@ Add a delay to the mechanic to ensure the bone is correctly initialized.
 
 ## RemapModel
 Remap a new model to the current model, part by part.
-| Attribute  | Aliases          | Description                                                         | Default |
-|------------|------------------|---------------------------------------------------------------------|---------|
-| modelid    | m, mid, model    | The model id of the current model                                   |         |
-| newmodelid | n, nid, newmodel | The model id of the new model                                       |         |
-| map        |                  | (Optional) The model if of a map used to map from newmodel to model |         |
+| Attribute  | Aliases          | Description                                                      | Default |
+|------------|------------------|------------------------------------------------------------------|---------|
+| modelid    | m, mid, model    | The model id of the current model                                |         |
+| newmodelid | n, nid, newmodel | The model id of the new model                                    |         |
+| map        |                  | (Optional) The model of a map used to map from newmodel to model |         |
 ### Example
 `- remapmodel{m=kindletronsr;n=kindletronsr_enraged} @self ~onDamaged =20%`  
 This will enrage Kindletron Sr and change the appearance of the model. However, all the animations are still using the old model.  
