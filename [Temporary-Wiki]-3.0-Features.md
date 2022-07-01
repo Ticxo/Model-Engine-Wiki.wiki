@@ -3,10 +3,10 @@
 Configure the rotational interaction between the head bone and body bone.
 | Attribute | Aliases | Description | Default |
 |:---:|:---:|---|:---:|
-| headuneven | hu, head |  | false |
+| headuneven | hu, head | Is the head clamp uneven | false |
 | maxhead | mh, mxh | Maximum angle the head can rotate while walking | 50 |
 | minhead | mnh | Minimum angle the head can rotate while walking | -maxhead |
-| bodyuneven | bu, body |  | false |
+| bodyuneven | bu, body | Is the body clamp uneven | false |
 | maxbody | mb, mxb | Maximum angle the body can rotate while idling | 50 |
 | minbody | mnb | Minimum angle the body can rotate while idling | -maxbody |
 | playermode | m, mode, player | Should the body reorient itself like vanilla mobs | false |
