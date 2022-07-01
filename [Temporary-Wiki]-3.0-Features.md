@@ -3,12 +3,12 @@
 Configure the rotational interaction between the head bone and body bone.
 | Attribute | Aliases | Description | Default |
 |:---:|:---:|---|:---:|
-| headuneven | hu, head | Is the head clamp uneven | false |
-| maxhead | mh, mxh | Maximum angle the head can rotate while walking | 50 |
-| minhead | mnh | Minimum angle the head can rotate while walking | -maxhead |
-| bodyuneven | bu, body | Is the body clamp uneven | false |
-| maxbody | mb, mxb | Maximum angle the body can rotate while idling | 50 |
-| minbody | mnb | Minimum angle the body can rotate while idling | -maxbody |
+| headuneven | hu, head | Is the head clamp uneven (used while model is walking) | false |
+| maxhead | mh, mxh | Maximum angle the head can rotate | 50 |
+| minhead | mnh | Minimum angle the head can rotate | -maxhead |
+| bodyuneven | bu, body | Is the body clamp uneven (used while model is idling) | false |
+| maxbody | mb, mxb | Maximum angle the body can rotate | 50 |
+| minbody | mnb | Minimum angle the body can rotate | -maxbody |
 | playermode | m, mode, player | Should the body reorient itself like vanilla mobs | false |
 | stable | s | Stable angle before the body rotates<br>E.g. if `maxbody` = 50, and `stable` = 15, the <br>head can rotate freely until it passes 65 degrees,<br>then the body would snap back to be 50 degrees <br>apart from the head. | 15 |
 | rdelay | rde | Delay in ticks before the body reorient itself | 10 |
