@@ -1,3 +1,4 @@
+# MM Mechanics
 ## BodyClamp
 Configure the rotational interaction between the head bone and body bone.
 | Attribute | Aliases | Description | Default |
