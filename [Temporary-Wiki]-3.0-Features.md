@@ -134,5 +134,4 @@ This keyframe would run the MM Skill that plays the dialogue and effect first, t
 Finally, you can make use of the Variable Placeholder system provided by Blockbench itself. This system is also extremely similar to MM's variable system, and it works on both MM skills and MEG commands.  
 ![image](https://user-images.githubusercontent.com/41558177/177031442-0f2ca7a4-973f-4e47-b34d-f82ee150398d.png)
 
-## Video Demo
-Coming soon
+## [Video Demo](https://youtu.be/JqVQ4ARJoIQ)
