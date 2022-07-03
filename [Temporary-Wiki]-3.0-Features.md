@@ -88,6 +88,15 @@ Manually set the target to see the vfx.
 
 ***
 
+## VFXChangePart
+Change the model of the VFX. The armor stand holding the VFX would change size if the VFX uses a different size.  
+| Attribute | Aliases | Description | Default |
+|---|---|---|---|
+| modelid | m, mid, model | The model id of the new VFX model |  |
+| partid | p, pid, part | The part id of the new VFX model |  |
+
+***
+
 # Scriptable keyframes
 Using the script keyframe, you can now call MM skills or MEG commands at the exact animation frame. You can add new script keyframes by opening the effects timeline within Blockbench.  
 ![image](https://user-images.githubusercontent.com/41558177/177030314-8db9a942-238d-4dd8-a228-1e354943e2ce.png)  
