@@ -1,4 +1,4 @@
-# MM Mechanics
+# MM Model Mechanics
 ## BodyClamp
 Configure the rotational interaction between the head bone and body bone.
 | Attribute | Aliases | Description | Default |
@@ -47,3 +47,92 @@ Link a leash bone to another.
 | sourceid | s, sid, src, source | The leash bone being leashed |  |
 | destid | d, did, dest | The leash bone holding the leash |  |
 > The leash would be visible as long as the destination is in view, or it will disappear. Double leash if you need it to be always visible (leash A to B, then leash B to A)
+
+***
+
+# MM VFX Mechanics
+## VFX
+Set the VFX of the mob.  
+**This does not spawn the VFX immediately so you can edit its properties.**
+| Attribute | Aliases | Description | Default |
+|---|---|---|---|
+| modelid | m, mid, model | The model id of the VFX |  |
+| partid | p, pid, part | The part id of the VFX |  |
+| remove | r | Is this mechanic used for removing a VFX | false |
+| radius | rad | The view radius of the VFX | base entity default |
+| color | c | The color of the VFX | FFFFFF |
+| enchant | en | If the VFX is enchanted | false |
+| visible | v | If the VFX is visible | true |
+| bvisible | bv | If the base entity of the VFX is visible. | false |
+| autotick | at | Should the VFX update by itself<br>When enabled, the VFX would update location, pitch and yaw | false |
+| autorange | ar | Should the VFX spawn/despawn automatically to player <br>based on distance | true |
+
+***
+
+## VFXSpawn
+Removed.
+
+***
+
+## VFXPoint
+Removed `useyaw` attribute.
+
+***
+
+## VFXObserver (vfxobs)
+Manually set the target to see the vfx.
+| Attribute | Aliases | Description | Default |
+|---|---|---|---|
+| remove | r | Hide from targets | false |
+| force | f | Force the target to see the VFX | false |
+
+***
+
+# Scriptable keyframes
+Using the script keyframe, you can now call MM skills or MEG commands at the exact animation frame. You can add new script keyframes by opening the effects timeline within Blockbench.  
+![image](https://user-images.githubusercontent.com/41558177/177030314-8db9a942-238d-4dd8-a228-1e354943e2ce.png)  
+Afterward, add a new keyframe on the Instructions timeline. Instead of the normal XYZ input, you will see an input called Script.  
+![image](https://user-images.githubusercontent.com/41558177/177030338-d663af59-8249-4026-ba9b-7b48ef0f96c1.png)
+
+## MM Skills
+You can call any custom-defined MM skills by using the prefix `mm:` and the skill name. For example:  
+```yml
+Primary_5:
+  Skills:
+    - message{m="Get punched";audience=world} @self
+    - explode @ModelPart{m=dr_axis;p=attack_point}
+```
+![image](https://user-images.githubusercontent.com/41558177/177030827-c7bc59c0-ff89-4545-8a60-3e5df1578d8a.png)  
+You can even use [Skill Parameters](https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/skills/skillparametersystem) within keyframes.
+```yml
+Primary_5:
+  Skills:
+    - message{m=<skill.dialogue>;audience=world} @self
+    - explode @ModelPart{m=dr_axis;p=attack_point}
+```
+![image](https://user-images.githubusercontent.com/41558177/177030890-dee52b88-8ce5-49a2-ad7a-7713305c653c.png)
+
+## MEG Commands
+MEG Commands are, by design, structurally very similar to MM mechanics. Currently, we have 7 commands which have the same attributes as their MM mechanic counterpart. However, **all commands will only target the model you are editing.**
+* changeparent = [ChangeParent](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#changeparent)
+* partvis = [PartVisibility](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#partvisibility)
+* tint = [Tint](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#tint)
+* enchant = [Enchant](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#enchant)
+* tag = [SetModelTag](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#setmodeltag)
+* changepart = [ChangePart](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#changepart)
+* remap = [RemapModel](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#remapmodel)
+
+To use a MEG command, you just enter it like using them as a normal mechanic.  
+![image](https://user-images.githubusercontent.com/41558177/177031244-1abfce42-da71-4978-a88f-8e429de8fe64.png)
+
+## Multiline scripts
+You can write multiple lines of scripts into a single keyframe, and you can also mix and match different script types.  
+![image](https://user-images.githubusercontent.com/41558177/177031293-34a39164-7ddf-4490-af9e-aae6008e86a7.png)  
+This keyframe would run the MM Skill that plays the dialogue and effect first, then the MEG command to enchant the arm bone.
+
+## Using Animation Variables
+Finally, you can make use of the Variable Placeholder system provided by Blockbench itself. This system is also extremely similar to MM's variable system, and it works on both MM skills and MEG commands.  
+![image](https://user-images.githubusercontent.com/41558177/177031442-0f2ca7a4-973f-4e47-b34d-f82ee150398d.png)
+
+## Video Demo
+Coming soon
