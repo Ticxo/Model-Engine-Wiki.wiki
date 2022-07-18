@@ -53,7 +53,6 @@ Link a leash bone to another.
 # MM VFX Mechanics
 ## VFX
 Set the VFX of the mob.  
-**This does not spawn the VFX immediately so you can edit its properties.**
 | Attribute | Aliases | Description | Default |
 |---|---|---|---|
 | modelid | m, mid, model | The model id of the VFX |  |
