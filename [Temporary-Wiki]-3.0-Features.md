@@ -1,3 +1,31 @@
+# New Bone Types
+
+## Item Bone
+**Tags: `ih_` for head display, `ir_` for main hand display, `il_`for off hand display**  
+**No cubes in bone**  
+
+Used to display an item on the desired slot.  
+Unlike the old hand bone, this bone is not linked to any equipment slots of the base entity. Although it would not auto-update, you can create as many item bones and hold as many item types as you want.  
+Configure the item display with [SetItemModel](https://github.com/Ticxo/Model-Engine-Wiki/wiki/%5BTemporary-Wiki%5D-3.0-Features#setitemmodel) mechanic.
+
+## Leash Bone
+**Tags: `l_`**  
+**No cubes in bone**  
+
+Mark a bone as the attachment point when being leashed. Can have multiple.  
+Connect a leash to this bone with the [Leash](https://github.com/Ticxo/Model-Engine-Wiki/wiki/%5BTemporary-Wiki%5D-3.0-Features#leash) mechanic.  
+The bone can also be the source of the leash with [LeashSelf](https://github.com/Ticxo/Model-Engine-Wiki/wiki/%5BTemporary-Wiki%5D-3.0-Features#leashself) mechanic.
+
+## Rendered Ghost Bone
+**Tags: `g_`**  
+**No cubes in bone**  
+
+Mark a ghost bone as rendered in-game.  
+Normal ghost bones (bones without cubes inside) are only used internally and do not spawn armor stands. Marking them as rendered would cause them to spawn an armor stand, but will not display any models.  
+You can set the model of a rendered ghost bone using the [ChangePart](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Mechanics#changepart) mechanic.
+
+***
+
 # MM Model Mechanics
 ## BodyClamp
 Configure the rotational interaction between the head bone and body bone.
