@@ -102,6 +102,17 @@ Add or remove a part of a different model to the targeted model. This will creat
 
 ***
 
+## SetModelTag
+Set the name displayed on the name tag of the model.
+| Attribute | Aliases | Description | Default |
+|:---:|:---:|---|:---:|
+| modelid | m, mid, model | The targeted model |  |
+| bone | b | The selected bone |  |
+| tag | t | The name, or a placeholder string |  |
+| visible | v | The visibility of the name tag | true |
+
+***
+
 ## SwapEntity
 Swap the model owner from one entity to the target.
 | Attribute | Aliases | Description | Default |
