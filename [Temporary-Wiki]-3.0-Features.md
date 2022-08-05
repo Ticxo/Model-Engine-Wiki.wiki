@@ -53,13 +53,54 @@ Link a leash bone to another.
 ## MountModel
 If the model has driver/passenger bones, mount entities to those bones.
 | Attribute | Aliases | Description | Default |
-|---|---|---|---|
+|:---:|:---:|---|:---:|
 | driver | d, drive | Is this mechanic mounting a driver | true |
 | force | f | Should the target be forced to mount on the bone<br>Driver: dismount the original driver and mount the target<br>Passenger: find a seat with the least passengers and mount the target | false |
 | damagemount | dmg | Can the mounted entity damage the mount | false |
 | mode | m | What mount mode should the mounted entity use<br>**Walking**: WASD ground controller<br>**Flying**: WASD-Sneak-Jump aerial controller (jump to ascend, shift to descend, shift while mount on ground to dismount)<br>**Flying_v16**: WASD-Pitch-Jump aerial controller for 1.16 (look up + space to ascend, look down + space to descend)<br>**Force_Walking**: Same as Walking, but mounted entity cannot dismount<br>**Force_Flying**: Same as Flying, but mounted entity cannot dismount | walking |
 | modelid | mid, model | Not Driver: The model ID of the passenger bones. |  |
 | pbone | p | Not Driver: A list of seats searched when mounting entities<br>Format: pbone=seat1,seat2,seat3<br>If force is not enabled, this will fill all the seats until no more passengers can be mounted. |  |
+
+***
+
+## SubModel
+Add or remove a part of a different model to the targeted model. This will create all child bones contained in the substitution, with the offset and rotation taken from the model.
+| Attribute | Aliases | Description | Default |
+|:---:|:---:|---|:---:|
+| modelid | m, mid, model | The targeted model |  |
+| partid | p, pid, part | The targeted part |  |
+| subpartid | sp, spid, subpart | The new part |  |
+| remove | r | Is this mechanic removing a part |  |
+
+***
+
+## SwapEntity
+Swap the model owner from one entity to the target.
+| Attribute | Aliases | Description | Default |
+|:---:|:---:|---|:---:|
+| modelid | m, mid, model | The targeted model |  |
+| hitbox | h | Should override hitbox | true |
+| invisible | i, invis | Should the base entity be invisible | true |
+| step | s | New step height of receiver entity | 0.5 |
+| radius | rad | View radius of the model | base entity default |
+
+***
+
+## LockModel
+Lock all yaw rotation of the model. Useful when trying to execute a skill without the model turning.
+| Attribute | Aliases | Description | Default |
+|:---:|:---:|---|:---:|
+| lock | l | True to lock the model rotation.<br>This would lock both the head and body yaw rotation,<br>but animations do still play. | true |
+
+***
+
+## SetItemModel
+Set the item displayed on an item bone.
+| Attribute | Aliases | Description | Default |
+|---|---|---|---|
+| modelid | m, mid, model | The targeted model |  |
+| bone | b | The targeted item bone |  |
+| item | i | The material name of a vanilla item, or the name of a MM item.<br>If this attribute is not set, it would set the item as AIR. |  |
 
 ***
 
@@ -100,7 +141,7 @@ Manually set the target to see the vfx.
 
 ***
 
-## VFXChangePart
+## VFXChangeModel
 Change the model of the VFX. The armor stand holding the VFX would change size if the VFX uses a different size.  
 | Attribute | Aliases | Description | Default |
 |---|---|---|---|
