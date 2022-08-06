@@ -84,6 +84,7 @@ If the model has driver/passenger bones, mount entities to those bones.
 |:---:|:---:|---|:---:|
 | driver | d, drive | Is this mechanic mounting a driver | true |
 | force | f | Should the target be forced to mount on the bone<br>Driver: dismount the original driver and mount the target<br>Passenger: find a seat with the least passengers and mount the target | false |
+| autodismount | ad | If the target is already mounted on another seat, should the target dismount from the old seat and mount on the new seat | false |
 | damagemount | dmg | Can the mounted entity damage the mount | false |
 | mode | m | What mount mode should the mounted entity use<br>**Walking**: WASD ground controller<br>**Flying**: WASD-Sneak-Jump aerial controller (jump to ascend, shift to descend, shift while mount on ground to dismount)<br>**Flying_v16**: WASD-Pitch-Jump aerial controller for 1.16 (look up + space to ascend, look down + space to descend)<br>**Force_Walking**: Same as Walking, but mounted entity cannot dismount<br>**Force_Flying**: Same as Flying, but mounted entity cannot dismount | walking |
 | modelid | mid, model | Not Driver: The model ID of the passenger bones. |  |
