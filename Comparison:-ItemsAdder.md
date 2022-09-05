@@ -11,22 +11,22 @@ This is in no way an effort to try to prove which plugin is better. ItemsAdder i
 | Blockbench Plugin | ✅ | ✅ |
 | Citizens Integration | ✅ | ✅ |
 | Community-Made Assets | ~20 | ~200 |
-| Configurable Tint Item | ❌<br>(Potion by default) | ✅<br>(Leather Horse Armor by default)<br>(All leather armor except helmet, all potions and tipped arrow) |
-| Cost | €17.95<br>($24.14, 12th June 2022) | $18.99 |
-| Effect Keyframes<br>(Keyframes for particle and sound effects) | ✅ | ❌ |
-| Hand Item Display | ✅ | ✅* <br>(head display) |
+| Configurable Tint Item | ❌<br>(Potion by default) | ✅<br>(Leather Horse Armor by default)<br>(All leather armor except helmet, all potions, tipped arrow and filled map) |
+| Cost | €19.95<br>($19.86, 4th September 2022) | $18.99 |
+| Effect Keyframes<br>(Keyframes for particle and sound effects) | ✅ | ✅*<br>([scriptable keyframe](https://github.com/Ticxo/Model-Engine-Wiki/wiki/%5BTemporary-Wiki%5D-3.0-Features#scriptable-keyframes)) |
+| Hand Item Display | ✅ | ✅ |
 | Head Position | Must be centered | Can be in any position |
 | Inverse Kinematics | ❌ | ✅* <br>(only segmented) |
 | Model Disguise | ❌ | ✅ |
 | Model Import | Save & Export using custom Blockbench plugin | Drag & Drop |
-| Model Rotation<br>(Body and Head bone interaction) | Special behavior<br>(body slowly rotates towards head rotation (not Vanilla style))<br>(entire model faces target when walking) | Player-style <br>(body rotates when head-body angle is too large)<br>(model faces towards traveling direction) || Multi-Mounting | ✅ | ✅ |
+| Model Rotation<br>(Body and Head bone interaction) | Special behavior<br>Body slowly rotates towards head rotation (not Vanilla style)<br>Entire model faces target when walking | Player & Entity style+<br>[Player] Body rotates when head-body angle is too large<br>[Entity] Body rotate after certain delay<br>Model faces towards traveling direction<br>Configurable stable angle, clamp angle, rotation duration and delay<br>Asymmetric clamp |
 | Multi-Nametag | ❌ | ✅ |
 | Multi-Hitbox | ❌ | ✅ |
-| MythicMobs Integration | 3 Mechanics (1 mechanic but does 3 things):<br>Apply model<br>Play & Stop animation<br>Override default animation | 30+ Mechanics<br>Apply & Remove model<br>Play & Stop animation<br>Override default animations<br>Mount & Dismount model<br>Set, Show & Hide nametags<br>Color & Enchant model<br>Disguise & Un-disguise player<br>Combine, Remove, Show & Hide bones<br>Bone parent swapping<br>Create statues<br>Advance Multi-hitbox configuration<br>Instant model variant swapping<br>10+ VFX-related mechanics |
+| MythicMobs Integration | 6 Mechanics (1 mechanic but does 6 things):<br>Apply model<br>Play & Stop animation<br>Override default animation<br>Mount & Dismount model<br>Color & Enchant model<br>Show & Hide bones<br>[More Info](https://itemsadder.devs.beer/plugin-usage/adding-content/mobs/advanced-method/mythicmobs) | 30+ Mechanics<br>Apply & Remove model<br>Play & Stop animation<br>Override default animations<br>Mount & Dismount model<br>Set, Show & Hide nametags<br>Color & Enchant model<br>Disguise & Un-disguise player<br>Combine, Remove, Show & Hide bones<br>Bone parent swapping<br>Create statues<br>Advance Multi-hitbox configuration<br>Instant model variant swapping<br>10+ VFX-related mechanics |
 | Non-Entity Model Related Features | ✅ | ❌ |
-| Packet Amount<br>(Lower the better) | 16-boned model x25<br>[Level at 23k packets per second](https://www.youtube.com/watch?v=dF0-Qg_3bIA) | 16-boned model x25<br>[Mode A: Level at 12k packets per second](https://www.youtube.com/watch?v=lfWuE3Cce5o)<br>[Mode B: Level at 7k packets per second](https://www.youtube.com/watch?v=hX8jSA_USTE) |
+| Packet Amount<br>(Lower the better) | 16-boned model x25<br>[Level at 12k packets per second](https://www.youtube.com/watch?v=EvP3JxrV6tU) | 16-boned model x25<br>[Mode A: Level at 12k packets per second](https://www.youtube.com/watch?v=lfWuE3Cce5o)<br>[Mode B: Level at 7k packets per second](https://www.youtube.com/watch?v=hX8jSA_USTE) |
 | Procedrual Animation<br>(Realtime calculations) | ❌ | ✅ |
 | Resource Pack Generation | ✅ | ✅ |
 | Scale Keyframes | ✅ | ❌ |
-| Stability | Beta<br>(12th June 2022) | Released over 2 years<br>(12th June 2022) |
+| Stability | Entity system released in March 2022<br>(12th June 2022) | Released over 2 years<br>(12th June 2022) |
 | VFX Model<br>(Lightweight models for projectiles) | ❌ | ✅ |
