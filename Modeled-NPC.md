@@ -5,7 +5,7 @@ Make sure the NPC is selected by looking at the NPC and running the command /npc
 
 Use the NPC type command /npc type <mobtype> (if needed) to change the NPC type from player to any other type. Example (PIG)
 
-Add the Model trait by using the trait command. /trait add model. At this point you should see the NPC become invisible. 
+Add the Model trait by using the trait command. /trait add model. At this point you should see the NPC become invisible.  
 **If you are using R3+, do /trait add meg_model instead.**
 
 You can now use the command to add your custom model to the NPC. /meg trait model add <ModelName>
